@@ -1,4 +1,4 @@
-# PixelVault
+# PixelVault Demo Game Shop
 
 Test message to change the file.
 
